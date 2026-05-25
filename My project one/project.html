@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم علوم الحاسوب - جامعة سامراء</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* تصفير الهوامش وتحديد الخط */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #58c09d;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* تنسيق الهيدر */
+        header {
+            background-color: #000000; /* أزرق داكن */
+            color: #fff;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header .logo h1 {
+            font-size: 2.5rem;
+            color: #f6ad55; /* لون ذهبي/برتقالي */
+            margin-bottom: 5px;
+        }
+
+        header .logo h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+            color: #e2e8f0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #f6ad55;
+        }
+
+        /* تنسيق الأقسام العامة */
+        .section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .bg-light {
+            background-color: #e2e8f0;
+            border-radius: 15px;
+        }
+
+        .section h2 {
+            color: #1a365d;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+
+        /* خط تزييني تحت العناوين */
+        .section h2::after {
+            content: '';
+            width: 60%;
+            height: 4px;
+            background-color: #f6ad55;
+            position: absolute;
+            bottom: -10px;
+            left: 20%;
+            border-radius: 2px;
+        }
+
+        #home p {
+            font-size: 1.2rem;
+            max-width: 900px;
+            margin: 0 auto;
+            color: #4a5568;
+        }
+
+        /* تنسيق البطاقات (للتدريسيين والطلبة) */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: #a9e8f8;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-bottom: 4px solid transparent;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            border-bottom: 4px solid #1a365d;
+        }
+
+        .card h3 {
+            color: #2b6cb0;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            color: #718096;
+        }
+
+        /* تنسيق الفوتر (حقوق المبرمج) */
+        footer {
+            background-color: #1a202c;
+            color: #cbd5e0;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+
+        .developer {
+            color: #f6ad55;
+            font-size: 1.2rem;
+        }
+
+        .developer strong {
+            color: #fff;
+        }
+        /* تنسيق حاوية الهيدر لتجعل الشعار والنصوص مرتبة تلقائياً */
+header .header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+}
+
+/* تنسيق حجم الشعار الجديد وحركته */
+.univ-logo {
+    height: 100px; /* يتحكم بارتفاع الشعار ليكون متناسقاً */
+    width: auto;   /* يحافظ على أبعاد الصورة بدون تشويه */
+    filter: drop-shadow(0px 4px 8px rgba(0,0,0,0.3)); /* يعطي ظل احترافي خلف الشعار */
+    display: block;
+    margin: 0 auto;
+}
+
+/* لتصغير حجم الشعار تلقائياً إذا فتحت الموقع من التلفون */
+@media only screen and (max-width: 700px) {
+    .univ-logo {
+        height: 75px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.JPEG" alt="شعار الجامعة " class="univ-logo">
+        <div class="logo">
+            <h1>جامعة سامراء</h1>
+            <h2>كلية العلوم التطبيقية | قسم علوم الحاسوب</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">الصفحة الرئيسية</a></li>
+                <li><a href="#teachers">قسم التدريسيين</a></li>
+                <li><a href="#students">قسم الطلبة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section">
+            <div class="section-content">
+                <h2>مرحباً بكم في قسم علوم الحاسوب</h2>
+                <p>يعد قسم علوم الحاسوب في جامعة سامراء صرحاً علمياً رائداً متخصصاً في دراسة التكنولوجيا الحديثة، هندسة البرمجيات، شبكات الحاسوب، والذكاء الاصطناعي. نهدف إلى إعداد وتخريج جيل من المبرمجين والمطورين ذوي الكفاءة العالية، القادرين على مواكبة التطور التقني السريع وتلبية احتياجات سوق العمل بكفاءة واحترافية.</p>
+            </div>
+        </section>
+
+        <section id="teachers" class="section bg-light">
+            <h2>قسم التدريسيين</h2>
+             <div class="card">
+                <h3>
+                 رئيس القسم 
+                </h3>
+                <p>
+                     ا.م.د مصطفى عبداللة ذياب 
+                </p>
+             </div>
+
+            <div class="cards-container">
+
+                <div class="card">
+                    <h3>[م.م احمد ياسين]</h3>
+                <p>
+                   مطور fullstack وخبير في تطوير البرمجيات
+                </p>
+               </div>
+
+                <div class="card">
+                <h3> [م.م محمد اسماعيل ]</h3>
+                  <p> خبير في قواعد البيانات</p>
+                </div>
+
+                <div class="card">
+                    <h3>[ا.م خالد سعيد البدري]</h3>
+                    <p>  خبير في أمن المعلومات والشبكات </p>
+                </div>
+
+                 <div class ="card">
+                    <h3>
+                     [م.م رائد اشرف كامل]
+                    </h3>
+                        <p>
+                           خبير في الانظمة الجامعية والشبكات 
+                        </p>
+                </div>
+                <div class ="card">
+                        <h3>
+                            [م.م عمر محمد ضايف]
+                        </h3>
+                        <p>
+                          متخصص في الهندسة الالكترونية 
+                        </p>
+                </div>
+                     <div class ="card">
+                             <h3>
+                               [م.م عمر حامد فليح]
+                             </h3>
+                             <p>
+                                متخصص في تكنلوجيا المعلومات 
+                             </p>
+                     </div>
+
+
+
+                     </div>
+            </div>
+        </section>
+
+        <section id="students" class="section">
+            <h2>قسم الطلبة</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>الدراسة المسائية  </h3>
+                      <p>
+                        المقرر : عمر  حامد فليح 
+                      </p>
+
+                       <p>
+                         الممثل : اسامة غانم مهدي 
+                      </p>
+                </div>
+                <div class="card">
+                    <h3>الدراسة  الصباحية  </h3>
+                        <p> 
+                         المقرر : محمد  اسماعيل
+                        </p>
+
+                         <p>
+                             الممثل : عبدالملك 
+                        </p>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة لجامعة سامراء - كلية العلوم التطبيقية &copy; 2026</p>
+        <p class="developer">برمجة وتطوير: المبرمج <strong>أسامة الفراجي</strong></p>
+    </footer>
+
+</body>
+</html>
